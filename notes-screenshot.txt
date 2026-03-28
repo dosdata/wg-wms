@@ -1,0 +1,6 @@
+Dashboard screenshot shows:
+- Sidebar with all 8 menu items: แดชบอร์ด, สินค้า, ล็อตสินค้า, เคลื่อนไหวสต็อก, ตำแหน่งจัดเก็บ, บันทึกอุณหภูมิ, FEFO แจ้งเตือน, AI วิเคราะห์
+- Dashboard cards showing: สินค้าทั้งหมด, ล็อตที่ Active, ใกล้หมดอายุ, หมดอายุแล้ว, สต็อกต่ำ, ตำแหน่งจัดเก็บ, ธุรกรรมล่าสุด
+- Clean cold-storage theme with blue/teal colors
+- User profile shown at bottom left
+- All values at 0 (no data yet - expected)
